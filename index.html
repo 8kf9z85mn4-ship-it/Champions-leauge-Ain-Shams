@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>🏆 دوري أبطال عين شمس</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🏆 دوري أبطال عين شمس</h1>
+  </header>
+  <main>
+    <section id="player-setup">
+      <h2>إعداد اللاعبين</h2>
+      <form id="playerForm">
+        <label for="numPlayers">اختر عدد اللاعبين:</label>
+        <input type="number" id="numPlayers" min="1" max="40" value="4" required>
+        <button type="button" onclick="generatePlayerInputs()">تأكيد العدد</button>
+        <div id="playerNamesFields"></div>
+        <button type="submit" style="display:none;" id="savePlayersBtn">حفظ الأسماء</button>
+      </form>
+      <div id="playersList"></div>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 دوري أبطال عين شمس</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

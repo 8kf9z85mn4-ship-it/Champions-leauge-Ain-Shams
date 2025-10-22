@@ -1,0 +1,96 @@
+body {
+  font-family: 'Tajawal', Arial, sans-serif;
+  background: #f4f6fb;
+  direction: rtl;
+  margin: 0;
+  padding: 0;
+  /* علامة مائية دراع بلايستيشن */
+  position: relative;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 400px;
+  height: 400px;
+  z-index: 0;
+  background-image: url('https://pngimg.com/d/playstation_controller_PNG6.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  opacity: 0.09;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+header, main, section, footer {
+  position: relative;
+  z-index: 1;
+}
+header {
+  background: #1e88e5;
+  color: #fff;
+  padding: 30px 0 10px 0;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(30,136,229,0.1);
+}
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+section {
+  background: #fff;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 20px;
+}
+h2 {
+  color: #1e88e5;
+  margin-top: 0;
+}
+label {
+  font-size: 18px;
+  margin-left: 10px;
+}
+input[type="number"], input[type="text"] {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  margin: 5px 0;
+  width: 180px;
+}
+button {
+  background: #1e88e5;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 16px;
+}
+button:hover {
+  background: #1565c0;
+}
+#playerNamesFields input {
+  display: block;
+  margin-bottom: 8px;
+}
+#playersList {
+  margin-top: 18px;
+  background: #e3f2fd;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 17px;
+}
+footer {
+  text-align: center;
+  padding: 10px 0;
+  background: #eee;
+  color: #333;
+  margin-top: 40px;
+  border-top: 1px solid #ddd;
+}
